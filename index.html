@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Minecraftのバレーボール対戦ゲーム BoolleY。はじめ方、操作とルール、キャラとオーグメント、パッチノート。"><title>BoolleY Wiki | コートガイド</title>
+<html lang="ja"><head><script>(() => {try {if(localStorage.getItem("boolley-theme")==="dark")document.documentElement.dataset.theme="dark";}catch{}})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Minecraftのバレーボール対戦ゲーム BoolleY。はじめ方、操作とルール、キャラとオーグメント、パッチノート。"><title>BoolleY Wiki | コートガイド</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Noto+Sans+JP:wght@400;500;600;700&amp;display=swap"><style>
 :root{color-scheme:light;--canvas:#d6dfe5;--paper:#f5f8f9;--card:#e9f0f4;--ink:#151f30;--secondary:#344657;--outline:#45566a;--navy:#17283e;--blue:#173e64;--orange:#e89459;--lime:#dbeb9f;--font:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,sans-serif;--display:"Barlow Condensed","Arial Narrow",Impact,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--canvas);color:var(--ink);font:400 1rem/1.83 var(--font);overflow-wrap:break-word}a{color:#194d7a;text-underline-offset:.23em}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ac491a;outline-offset:3px}button,input{font:inherit}[hidden]{display:none!important}.wrap,main{width:min(1160px,calc(100% - 56px));margin-inline:auto}.top{background:#121e2e;border-bottom:4px solid var(--orange)}.top nav{display:flex;align-items:center;justify-content:space-between;gap:.65rem 1.4rem;flex-wrap:wrap;padding:.8rem 0}.top nav>div{display:flex;flex-wrap:wrap;gap:.4rem 1.05rem;align-items:center}.top a{color:#f0f5fa;text-decoration:none;font-size:.88rem;font-weight:700}.top a:hover{text-decoration:underline}.top .brand{font:800 1.4rem/1.15 var(--display);letter-spacing:.11em}.top nav>div>a[href="patch.html"]{padding:.21rem .58rem;background:var(--lime);color:#1b2b19}.top :focus-visible,.hero :focus-visible{outline-color:#ffe890}
@@ -14,8 +14,44 @@ main>section{margin-top:clamp(2rem,5vw,4rem);scroll-margin-top:1rem}main>section
 #patches{padding:1.15rem 1.3rem;border:3px solid #253b51;border-left:8px solid #305c82;background:var(--lime)}#patches .k{color:#365533}#patches h2{margin-bottom:.5rem}#patches .btn{margin-top:.65rem;background:#162a3e;color:#f0f4f8}#patches .btn:hover{background:#315671}.buttons,.filters{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}#characters,#augments{margin-top:1.5rem}.filters{margin:1rem 0}.filters input{width:min(100%,23rem);background:var(--paper);color:var(--ink);border:2px solid var(--outline);border-radius:3px;padding:.6rem .75rem}
 .player{border-top:5px solid #345b7c}.player header{display:flex;align-items:center;gap:.75rem}.player dt{color:#214e77}.letter{display:grid;place-items:center;width:2.6rem;height:2.6rem;background:var(--navy);color:var(--tone);font:800 1.55rem var(--display);border-radius:2px}.stats{margin-top:1rem}.stats>div{display:grid;grid-template-columns:5.5em 1fr 1.8em;align-items:center;gap:.45rem;font-size:.79rem}.meter{height:7px;background:#c2d0dc;border-radius:2px}.meter i{height:100%;display:block;background:#416d96;border-radius:2px}.augment{border-left:5px solid var(--tier)}.silver{--tier:#506b7f}.gold{--tier:#8a561c}.prism{--tier:#75498a}.meta{display:flex;justify-content:space-between;gap:.5rem;font-size:.77rem;margin-bottom:.4rem}.augment .meta span{color:var(--tier);font-weight:700}.faq details{padding:.8rem 1rem;border:2px solid var(--outline);background:var(--paper);margin-bottom:.48rem}.faq summary{font-weight:700;cursor:pointer}.faq p{color:var(--secondary)}
 @media(max-width:760px){.quick{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1.2rem}.quick a:nth-child(odd){border-left:0}.quick a:nth-child(n+3){border-top:2px solid #6d839a}}@media(max-width:600px){#controls .grid{grid-template-columns:1fr}.quick a{font-size:.82rem}.hero::before{inset-inline-start:60%}}
+
+/* Shared theme switch. */
+.top .theme-tools{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem}
+.theme-switch{padding:.32rem .5rem;min-height:36px;gap:.4rem;background:#1d3047;border:2px solid #a7b9ce;color:#f0f5fa;white-space:nowrap;font-size:.78rem}
+.theme-switch:hover{background:#304a68;color:#fff}
+.theme-track{display:inline-flex;align-items:center;width:29px;height:16px;padding:2px;border-radius:12px;background:#a7b9ce}
+.theme-track::before{content:"";width:12px;height:12px;border-radius:50%;background:#18283d;transform:translateX(0)}
+.theme-switch[aria-checked="true"] .theme-track{background:#d2e89d}
+.theme-switch[aria-checked="true"] .theme-track::before{transform:translateX(13px)}
+:root[data-theme="dark"]{color-scheme:dark;--canvas:#101823;--paper:#26384c;--card:#243548;--ink:#f2f6fb;--secondary:#c8d6e5;--outline:#8099b3;--navy:#17283e;--blue:#294a70}
+[data-theme="dark"] a{color:#baddff}
+[data-theme="dark"] .top a{color:#f0f5fa}
+[data-theme="dark"] .top nav>div>a[href="patch.html"]{color:#1b2b19}
+[data-theme="dark"] .k{color:#b9dafa}
+[data-theme="dark"] .hero .k{color:#e7a571}
+[data-theme="dark"] :is(a,button,input,summary):focus-visible{outline-color:#f1c690}
+[data-theme="dark"] .btn:hover,[data-theme="dark"] button:hover{background:#405972}
+[data-theme="dark"] .btn.primary:hover,[data-theme="dark"] button[aria-pressed="true"]:hover{background:#ebf3c4;color:#172717}
+[data-theme="dark"] .hero .btn:not(.primary):hover{background:#385773}
+[data-theme="dark"] .theme-switch:hover{background:#304a68}
+
+[data-theme="dark"] .toc{background:#1d2b3a}
+[data-theme="dark"] #start article:nth-child(even),[data-theme="dark"] #flow article:nth-child(even){background:#203045}
+[data-theme="dark"] #start article::before,[data-theme="dark"] #flow article::before{color:#aecfeb}
+[data-theme="dark"] #controls{background:#19283b}
+[data-theme="dark"] #controls h3,[data-theme="dark"] .player dt{color:#b4d8fa}
+[data-theme="dark"] kbd{background:#3b5068;color:#eef6ff;border-color:#8ca7c2}
+[data-theme="dark"] code{color:#ffd3a8}
+[data-theme="dark"] #patches{background:#293729;border-color:#a4bb77;border-left-color:#b9d489}
+[data-theme="dark"] #patches .k{color:#d2e89d}
+[data-theme="dark"] .player{border-top-color:#7eadd8}
+[data-theme="dark"] .meter{background:#132032}
+[data-theme="dark"] .meter i{background:#7fa7ce}
+[data-theme="dark"] .silver{--tier:#c8dae8}
+[data-theme="dark"] .gold{--tier:#f1c789}
+[data-theme="dark"] .prism{--tier:#e2b6f7}
 </style></head><body>
-<header class="top"><nav class="wrap" aria-label="Wikiメニュー"><a class="brand" href="#">BOOLLEY / WIKI</a><div><a href="#start">始め方</a><a href="#controls">操作</a><a href="#flow">ルール</a><a href="patch.html">パッチノート</a><a href="#characters">キャラ</a><a href="#augments">オーグメント</a></div></nav></header><main>
+<header class="top"><nav class="wrap" aria-label="Wikiメニュー"><a class="brand" href="#">BOOLLEY / WIKI</a><div><a href="#start">始め方</a><a href="#controls">操作</a><a href="#flow">ルール</a><a href="patch.html">パッチノート</a><a href="#characters">キャラ</a><a href="#augments">オーグメント</a><button type="button" class="theme-switch" id="theme-switch" role="switch" aria-checked="false" hidden><span class="theme-track" aria-hidden="true"></span>ダークモード</button></div></nav></header><main>
 <div class="hero"><p class="k">MINECRAFT VOLLEYBALL · GAME GUIDE</p><h1>BoolleY</h1><p class="lead">初めてのサーブから、試合を変える一手まで。遊び方・キャラクター・オーグメントをひとつに。</p><div class="hero-actions"><a class="btn primary" href="#start">ゲームを始める</a><a class="btn" href="patch.html">パッチノート <span aria-hidden="true">↗</span></a></div><div class="quick"><a href="#start">始め方</a><a href="#controls">操作方法</a><a href="#flow">ルール</a><a href="#dex">キャラとオーグメント</a></div></div>
 <nav class="toc" aria-label="ページの目次"><a href="#start">はじめ方</a><a href="#controls">操作</a><a href="#flow">試合の流れ</a><a href="#dex">図鑑</a><a href="#faq">よくある質問</a><a href="patch.html">パッチノート全文</a></nav>
 <section id="start"><p class="k">START HERE</p><h2>始め方</h2><div class="grid"><article class="card"><h3>サーバーに入る</h3><p>案内されたサーバーにMinecraft Java版で接続。サーバーリソースパックを「有効」にすると、カード・専用HUD・応援歌が使える。適用状況は /volley pack、再試行は /volley pack retry。</p></article><article class="card"><h3>キャラクターを選ぶ</h3><p>ロビーのコンパスから「キャラクター選択」へ。左右の矢印で切り替え、中央のカードをクリックして決定。</p></article><article class="card"><h3>試合を作る・参加する</h3><p>ロビーのホットバー左端のコンパスを右クリックし、「試合一覧」を選ぶ。部屋を作るか既存の部屋に参加し、BULLかFOXに入る。主催者が「試合開始」を押すと試合が始まる。</p></article><article class="card"><h3>先に練習する</h3><p>/volley tutorial でサーブ・レシーブ・トス・スパイク・ブロックを順に体験。/volley training は球出しマシン、/volley training serve はサーブ専用。退出は /volley leave。</p></article></div></section>
@@ -145,4 +181,21 @@ if(modes.length){
  addEventListener('hashchange',()=>{if(['#characters','#augments','#dex'].includes(location.hash))route();});
  route();
 }
-</script></body></html>
+</script><script>(() => {
+ const root=document.documentElement, toggle=document.getElementById("theme-switch");
+ const sync=()=>toggle.setAttribute("aria-checked",String(root.dataset.theme==="dark"));
+ sync();
+ toggle.hidden=false;
+ toggle.addEventListener("click",()=>{
+  const next=root.dataset.theme==="dark"?"light":"dark";
+  root.dataset.theme=next;
+  try{localStorage.setItem("boolley-theme",next);}catch{}
+  sync();
+ });
+ window.addEventListener("storage",event=>{
+  if(event.key==="boolley-theme"||event.key===null){
+   root.dataset.theme=event.newValue==="dark"?"dark":"light";
+   sync();
+  }
+ });
+})();</script></body></html>
