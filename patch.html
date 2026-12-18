@@ -66,6 +66,16 @@ main{width:min(930px,calc(100% - 56px))}.hero h1{font-size:clamp(1.8rem,6vw,3.5r
 .change-card .ability-block{background:var(--paper);border-top:2px solid var(--outline)}
 .ability-block h5{margin:0;padding:.58rem 1rem 0;color:var(--ink);font-size:.9rem}
 .change-card .ability-block ul{border:0;padding-top:.45rem}
+
+/* Solid type labels retain the palette in both themes. */
+.badge.new{--badge-fill:#6942a4}
+.badge.buff{--badge-fill:#236441}
+.badge.nerf{--badge-fill:#a43145}
+.badge.adjust{--badge-fill:#805719}
+.badge.change{--badge-fill:#275f93}
+.badge.fix{--badge-fill:#505d71}
+.badge.remove{--badge-fill:#9c3240}
+.change-card .badge,.patch-key .badge{color:#fff;background:var(--badge-fill,#505d71);border-color:var(--badge-fill,#505d71);border-radius:0;font-weight:800}
 </style></head>
 <body>
 <header class="top"><nav class="wrap" aria-label="Wiki"><a class="brand" href="index.html">← BOOLLEY / WIKI</a><div class="theme-tools"><a href="index.html#dex">図鑑へ</a><button type="button" class="theme-switch" id="theme-switch" role="switch" aria-checked="false" hidden><span class="theme-track" aria-hidden="true"></span>ダークモード</button></div></nav></header>
