@@ -76,10 +76,28 @@ main{width:min(930px,calc(100% - 56px))}.hero h1{font-size:clamp(1.8rem,6vw,3.5r
 .badge.fix{--badge-fill:#505d71}
 .badge.remove{--badge-fill:#9c3240}
 .change-card .badge,.patch-key .badge{color:#fff;background:var(--badge-fill,#505d71);border-color:var(--badge-fill,#505d71);border-radius:0;font-weight:800}
+
+/* Keep release notes in one column; the archive itself sits beside them. */
+.patch-layout{width:min(1160px,calc(100% - 56px));display:grid;grid-template-columns:185px minmax(0,930px);gap:1.35rem;align-items:start}
+.patch-content{min-width:0}
+.patch-history{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;padding:.85rem;border:2px solid var(--outline);border-top:5px solid var(--orange);background:var(--paper);color:var(--ink)}
+.patch-history h2{font-size:1rem;margin:0 0 .65rem}
+.patch-history ul{display:grid;gap:.42rem;list-style:none;margin:0;padding:0}
+.patch-history a{display:block;padding:.46rem .62rem;border:2px solid var(--outline);background:var(--card);color:var(--ink);font-size:.9rem;font-weight:700;text-decoration:none}
+.patch-history a:hover{border-color:var(--orange);text-decoration:underline}
+.patch-history a[aria-current="true"]{border-color:#173e64;border-left:5px solid var(--orange);background:#173e64;color:#fff}
+.patch-release{scroll-margin-top:1rem}
+@media(max-width:760px){.patch-layout{width:calc(100% - 28px);grid-template-columns:minmax(0,1fr);gap:1rem}.patch-history{position:static;max-height:none}.patch-history ul{grid-template-columns:repeat(auto-fit,minmax(7.6rem,1fr))}}
 </style></head>
 <body>
 <header class="top"><nav class="wrap" aria-label="Wiki"><a class="brand" href="index.html">← BOOLLEY / WIKI</a><div class="theme-tools"><a href="index.html#dex">図鑑へ</a><button type="button" class="theme-switch" id="theme-switch" role="switch" aria-checked="false" hidden><span class="theme-track" aria-hidden="true"></span>ダークモード</button></div></nav></header>
-<main><section id="patch-1-1" aria-labelledby="release-heading">
+<main class="patch-layout">
+<aside class="patch-history"><nav aria-labelledby="patch-history-heading">
+<h2 id="patch-history-heading">パッチ一覧</h2>
+<!-- Add one link and its matching .patch-release section per published version, newest first. -->
+<ul><li><a href="#patch-1-1" aria-current="true">パッチ1.1</a></li></ul>
+</nav></aside>
+<div class="patch-content"><section class="patch-release" id="patch-1-1" aria-labelledby="release-heading">
 <header class="hero" id="patches"><p class="k">PATCH NOTES</p><h1>パッチノート</h1>
 <div class="release"><h2 id="release-heading">パッチ1.1</h2><span class="date">2026年12月17日〜<time datetime="2026-12-18">18日</time></span></div>
 <nav class="jump" aria-label="変更点のカテゴリ"><a href="#characters">キャラクター</a><a href="#systems">システム</a><a href="#augments">オーグメント</a></nav><div class="patch-key" aria-label="変更種別の凡例"><span class="badge new">NEW</span><span class="badge buff">強化</span><span class="badge nerf">弱体化</span><span class="badge adjust">調整</span><span class="badge change">変更</span><span class="badge fix">修正</span><span class="badge remove">削除</span></div></header>
@@ -214,7 +232,7 @@ main{width:min(930px,calc(100% - 56px))}.hero h1{font-size:clamp(1.8rem,6vw,3.5r
 </div></section>
 </section>
 <footer><a href="index.html">Wikiトップへ戻る</a></footer>
-</main><script>(() => {
+</div></main><script>(() => {
  const root=document.documentElement, toggle=document.getElementById("theme-switch");
  const sync=()=>toggle.setAttribute("aria-checked",String(root.dataset.theme==="dark"));
  sync();
@@ -230,5 +248,27 @@ main{width:min(930px,calc(100% - 56px))}.hero h1{font-size:clamp(1.8rem,6vw,3.5r
    root.dataset.theme=event.newValue==="dark"?"dark":"light";
    sync();
   }
+ });
+})();</script><script>(() => {
+ const links=[...document.querySelectorAll(".patch-history a[href^='#']")];
+ const releases=links.map(link=>({link, section:document.getElementById(link.hash.slice(1))}))
+  .filter(item=>item.section?.classList.contains("patch-release"));
+ function showRelease() {
+  let id;
+  try { id=decodeURIComponent(location.hash.slice(1)); } catch { id=""; }
+  const target=document.getElementById(id);
+  const active=releases.find(({section})=>section===target||target&&section.contains(target))??releases[0];
+  for(const {link,section} of releases){
+   const selected=section===active.section;
+   section.hidden=!selected;
+   if(selected)link.setAttribute("aria-current","true");
+   else link.removeAttribute("aria-current");
+  }
+  return target && active?.section.contains(target) ? target : null;
+ }
+ showRelease();
+ window.addEventListener("hashchange",()=>{
+  const target=showRelease();
+  if(target)target.scrollIntoView();
  });
 })();</script></body></html>
