@@ -61,62 +61,67 @@ main{width:min(930px,calc(100% - 56px))}.hero h1{font-size:clamp(1.8rem,6vw,3.5r
 .patch-key{display:flex;flex-wrap:wrap;gap:.38rem;margin:1.25rem 0 0}
 .patch-key .badge{color:var(--change-color);background:var(--paper);border-color:var(--change-color)}
 @media(max-width:580px){.change-card li.delta-row{grid-template-columns:max-content minmax(0,1fr)}.delta-values{grid-column:2}}
+.kind-remove,.badge.remove{--change-color:#9c3240}
+[data-theme="dark"] .kind-remove,[data-theme="dark"] .badge.remove{--change-color:#ffa9b3}
+.change-card .ability-block{background:var(--paper);border-top:2px solid var(--outline)}
+.ability-block h5{margin:0;padding:.58rem 1rem 0;color:var(--ink);font-size:.9rem}
+.change-card .ability-block ul{border:0;padding-top:.45rem}
 </style></head>
 <body>
 <header class="top"><nav class="wrap" aria-label="Wiki"><a class="brand" href="index.html">← BOOLLEY / WIKI</a><div class="theme-tools"><a href="index.html#dex">図鑑へ</a><button type="button" class="theme-switch" id="theme-switch" role="switch" aria-checked="false" hidden><span class="theme-track" aria-hidden="true"></span>ダークモード</button></div></nav></header>
 <main><section id="patch-1-1" aria-labelledby="release-heading">
 <header class="hero" id="patches"><p class="k">PATCH NOTES</p><h1>パッチノート</h1>
 <div class="release"><h2 id="release-heading">パッチ1.1</h2><span class="date">2026年12月17日〜<time datetime="2026-12-18">18日</time></span></div>
-<nav class="jump" aria-label="変更点のカテゴリ"><a href="#characters">キャラクター</a><a href="#systems">システム</a><a href="#augments">オーグメント</a></nav><div class="patch-key" aria-label="変更種別の凡例"><span class="badge new">新規</span><span class="badge buff">強化</span><span class="badge nerf">弱体化</span><span class="badge adjust">調整</span><span class="badge change">変更</span><span class="badge fix">修正</span></div></header>
+<nav class="jump" aria-label="変更点のカテゴリ"><a href="#characters">キャラクター</a><a href="#systems">システム</a><a href="#augments">オーグメント</a></nav><div class="patch-key" aria-label="変更種別の凡例"><span class="badge new">NEW</span><span class="badge buff">強化</span><span class="badge nerf">弱体化</span><span class="badge adjust">調整</span><span class="badge change">変更</span><span class="badge fix">修正</span><span class="badge remove">削除</span></div></header>
 <section class="group" id="characters" aria-labelledby="characters-heading">
 <h3 id="characters-heading">キャラクター</h3><div class="cards">
 <article class="change-card kind-new">
-<div class="labels"><span class="category">キャラクター</span><span class="badge new">新規</span></div>
+<div class="labels"><span class="category">キャラクター</span><span class="badge new">NEW</span></div>
 <h4>レオナルド</h4>
-<ul><li>サーブ後、着弾するか相手が拾うまで、視点でボールを左右・下方向に曲げられる。上には曲がらない。</li><li>応援歌が流れている間、味方の移動速度が20%上がり、スタミナ消費が50%減る。曲はBULLとFOXで異なる。レオナルド自身のサーブに切り替わっても効果は途切れない。</li></ul>
+<div class="ability-block"><h5>パッシブ</h5><ul><li class="kind-new"><span class="badge new">NEW</span> サーブ後、着弾するか相手が拾うまで、視点でボールを左右・下方向に曲げられる。上には曲がらない。</li></ul></div><div class="ability-block"><h5>アクティブ</h5><ul><li class="kind-new"><span class="badge new">NEW</span> 応援歌が流れている間、味方の移動速度が20%上がり、スタミナ消費が50%減る。曲はBULLとFOXで異なる。レオナルド自身のサーブに切り替わっても効果は途切れない。</li></ul></div>
 </article>
 <article class="change-card kind-new">
-<div class="labels"><span class="category">キャラクター</span><span class="badge new">新規</span></div>
+<div class="labels"><span class="category">キャラクター</span><span class="badge new">NEW</span></div>
 <h4>ニコチン</h4>
-<ul><li>スパイクの左右のカーブが大きくなる。</li><li>アクティブスキルは次のスパイク1本に適用。飛行後半で最初とは逆向きに滑らかに曲がり、色付きの軌跡は相手にも見える。</li></ul>
+<div class="ability-block"><h5>パッシブ</h5><ul><li class="kind-new"><span class="badge new">NEW</span> スパイクの左右のカーブが大きくなる。</li></ul></div><div class="ability-block"><h5>アクティブ</h5><ul><li class="kind-new"><span class="badge new">NEW</span> 次のスパイク1本に適用。飛行後半で最初とは逆向きに滑らかに曲がり、色付きの軌跡は相手にも見える。</li></ul></div>
 </article>
 <article class="change-card kind-new">
-<div class="labels"><span class="category">キャラクター</span><span class="badge new">新規</span></div>
+<div class="labels"><span class="category">キャラクター</span><span class="badge new">NEW</span></div>
 <h4>マテオ</h4>
-<ul><li>レシーブの高さは通常の1.5倍。</li><li>スキル付きのトスはネット付近の空中まで飛んでから5秒間止まり、そのあと真下に落ちる。</li></ul>
+<div class="ability-block"><h5>パッシブ</h5><ul><li class="kind-new"><span class="badge new">NEW</span> レシーブの高さは通常の1.5倍。</li></ul></div><div class="ability-block"><h5>アクティブ</h5><ul><li class="kind-new"><span class="badge new">NEW</span> スキル付きのトスはネット付近の空中まで飛んでから5秒間止まり、そのあと真下に落ちる。</li></ul></div>
 </article>
 <article class="change-card kind-new">
-<div class="labels"><span class="category">キャラクター</span><span class="badge new">新規</span></div>
+<div class="labels"><span class="category">キャラクター</span><span class="badge new">NEW</span></div>
 <h4>チアゴ</h4>
-<ul><li>相手のブロックで自陣に戻ったボールに限り、通常・ダイブのレシーブ範囲が広がり、高く拾える。</li><li>アクティブスキルは半径5ブロックの円を展開。円に落ちた球を通常の2倍の高さへ自動でレシーブする。</li></ul>
+<div class="ability-block"><h5>パッシブ</h5><ul><li class="kind-new"><span class="badge new">NEW</span> 相手のブロックで自陣に戻ったボールに限り、通常・ダイブのレシーブ範囲が広がり、高く拾える。</li></ul></div><div class="ability-block"><h5>アクティブ</h5><ul><li class="kind-new"><span class="badge new">NEW</span> 半径5ブロックの円を展開。円に落ちた球を通常の2倍の高さへ自動でレシーブする。</li></ul></div>
 </article>
 <article class="change-card kind-change">
 <div class="labels"><span class="category">キャラクター</span><span class="badge change">変更</span></div>
 <h4>テユン</h4>
-<ul><li class="delta-row kind-change"><span class="badge change">変更</span> <span class="delta-label">追尾スキルの終了条件</span> <span class="delta-values"><span class="delta-before">従来の終了条件</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">味方のボールタッチ・Qの再入力を追加</strong></span></li></ul>
+<div class="ability-block"><h5>アクティブ：追尾スキル</h5><ul><li class="kind-new"><span class="badge new">NEW</span> <strong>味方がボールに触れる</strong>と終了</li><li class="kind-new"><span class="badge new">NEW</span> 発動中に<strong>Qをもう一度押す</strong>と中断</li></ul></div>
 </article>
 <article class="change-card kind-adjust">
 <div class="labels"><span class="category">キャラクター</span><span class="badge adjust">調整</span></div>
 <h4>マヤ</h4>
-<ul><li class="delta-row kind-nerf"><span class="badge nerf">弱体化</span> <span class="delta-label">パッシブのジャンプ力補正</span> <span class="delta-values"><span class="delta-before">あり</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">なし</strong></span></li><li class="kind-buff"><span class="badge buff">強化</span> ジャンプチャージを高速化</li><li class="delta-row kind-buff"><span class="badge buff">強化</span> <span class="delta-label">空中でSpaceを長押し</span> <span class="delta-values"><span class="delta-before">緩降下なし</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">緩降下</strong></span></li><li class="kind-change"><span class="badge change">変更</span> アクティブスキルはボール保持中に発動。ゲート出現から1.5秒後、チャージ量に応じたスパイク速度で落球</li></ul>
+<div class="ability-block"><h5>パッシブ</h5><ul><li class="kind-remove"><span class="badge remove">削除</span> <strong>パッシブのジャンプ力補正</strong></li><li class="kind-buff"><span class="badge buff">強化</span> ジャンプチャージを高速化</li><li class="kind-new"><span class="badge new">NEW</span> <strong>空中でSpaceを長押し</strong>すると<strong>緩降下</strong>できる</li></ul></div><div class="ability-block"><h5>アクティブ：スカイドロップ</h5><ul><li class="kind-change"><span class="badge change">変更</span> ボール保持中に発動。ゲート出現から1.5秒後、チャージ量に応じたスパイク速度で落球</li></ul></div>
 </article>
 <article class="change-card kind-adjust">
 <div class="labels"><span class="category">キャラクター</span><span class="badge adjust">調整</span></div>
 <h4>ジャック</h4>
-<ul><li class="delta-row kind-buff"><span class="badge buff">強化</span> <span class="delta-label">通常のブロック幅</span> <span class="delta-values"><span class="delta-before">通常幅</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">通常幅の2倍</strong></span></li><li class="delta-row kind-nerf"><span class="badge nerf">弱体化</span> <span class="delta-label">ブロックのクールダウン</span> <span class="delta-values"><span class="delta-before">免除</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">通常どおり</strong></span></li><li class="delta-row kind-change"><span class="badge change">変更</span> <span class="delta-label">アクティブスキル</span> <span class="delta-values"><span class="delta-before">左右のシールド</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">ネットと平行なバリア（高さ10ブロック・5秒間・1回ブロックで消失）</strong></span></li></ul>
+<div class="ability-block"><h5>パッシブ</h5><ul><li class="delta-row kind-buff"><span class="badge buff">強化</span> <span class="delta-label">通常のブロック幅</span> <span class="delta-values"><span class="delta-before">通常幅</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">通常幅の2倍</strong></span></li><li class="kind-remove"><span class="badge remove">削除</span> <strong>ブロックのクールダウン免除</strong></li></ul></div><div class="ability-block"><h5>アクティブ：アイアンウォール</h5><ul><li class="delta-row kind-change"><span class="badge change">変更</span> <span class="delta-label">バリアの挙動</span> <span class="delta-values"><span class="delta-before">左右のシールド</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">ネットと平行なバリア（高さ10ブロック・5秒間・1回ブロックで消失）</strong></span></li></ul></div>
 </article>
 </div></section>
 <section class="group" id="systems" aria-labelledby="systems-heading">
 <h3 id="systems-heading">システム</h3><div class="cards">
 <article class="change-card kind-new">
-<div class="labels"><span class="category">システム</span><span class="badge new">新規</span></div>
+<div class="labels"><span class="category">システム</span><span class="badge new">NEW</span></div>
 <h4>得点リプレイ</h4>
-<ul><li>得点時に、チームを問わず最後にボールに触れた選手の名前を表示。相手の打球を自陣で触って落とした場合は、最後に触った守備側の選手を表示する。</li><li>リプレイ前に最後に触れた選手をアップで映し、短い青の画面切り替えを挟む。</li><li>トスから落球までを、本人のスキンを使って外から再現。主観視点を廃止し、着地直前は真上から映す。</li><li class="delta-row kind-change"><span class="badge change">変更</span> <span class="delta-label">再生速度</span> <span class="delta-values"><span class="delta-before">0.8倍速</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">0.7倍速</strong></span></li><li>着弾マークを、遠くからでも見やすい琥珀色のリングと光の柱に変更。チャレンジでは別に実際の接地範囲を表示する。</li><li class="delta-row kind-change"><span class="badge change">変更</span> <span class="delta-label">Spaceでスキップに必要な票</span> <span class="delta-values"><span class="delta-before">参加者の半数以上</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">参加者の過半数（4人なら3票）</strong></span></li></ul>
+<ul><li class="kind-new"><span class="badge new">NEW</span> 得点時に、チームを問わず最後にボールに触れた選手の名前を表示。相手の打球を自陣で触って落とした場合は、最後に触った守備側の選手を表示する。</li><li class="kind-new"><span class="badge new">NEW</span> リプレイ前に最後に触れた選手をアップで映し、短い青の画面切り替えを挟む。</li><li>トスから落球までを、本人のスキンを使って外から再現。着地直前は真上から映す。</li><li class="kind-remove"><span class="badge remove">削除</span> <strong>リプレイの主観視点</strong></li><li class="delta-row kind-change"><span class="badge change">変更</span> <span class="delta-label">再生速度</span> <span class="delta-values"><span class="delta-before">0.8倍速</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">0.7倍速</strong></span></li><li>着弾マークを、遠くからでも見やすい琥珀色のリングと光の柱に変更。チャレンジでは別に実際の接地範囲を表示する。</li><li class="delta-row kind-change"><span class="badge change">変更</span> <span class="delta-label">Spaceでスキップに必要な票</span> <span class="delta-values"><span class="delta-before">参加者の半数以上</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">参加者の過半数（4人なら3票）</strong></span></li></ul>
 </article>
 <article class="change-card kind-new">
-<div class="labels"><span class="category">システム</span><span class="badge new">新規</span></div>
+<div class="labels"><span class="category">システム</span><span class="badge new">NEW</span></div>
 <h4>ライン判定・チャレンジ</h4>
-<ul><li>落球による得点では、最初の判定と暫定得点の表示後、3.5秒以内に右クリックでチャレンジできる。</li><li>真上から透過表示したボールと接地範囲を確認。接地範囲が白線に少しでも触れていればイン。判定が覆った場合は変更前後の得点を表示する。</li></ul>
+<ul><li class="kind-new"><span class="badge new">NEW</span> 落球による得点では、最初の判定と暫定得点の表示後、3.5秒以内に右クリックでチャレンジできる。</li><li>真上から透過表示したボールと接地範囲を確認。接地範囲が白線に少しでも触れていればイン。判定が覆った場合は変更前後の得点を表示する。</li></ul>
 </article>
 <article class="change-card kind-buff">
 <div class="labels"><span class="category">システム</span><span class="badge buff">強化</span></div>
@@ -129,14 +134,14 @@ main{width:min(930px,calc(100% - 56px))}.hero h1{font-size:clamp(1.8rem,6vw,3.5r
 <ul><li class="kind-buff"><span class="badge buff">強化</span> レシーブの高さを引き上げ、通常・ダイブの判定半径を拡大</li><li class="delta-row kind-buff"><span class="badge buff">強化</span> <span class="delta-label">ダイブの飛距離</span> <span class="delta-values"><span class="delta-before">従来の距離</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">1.5倍</strong></span></li></ul>
 </article>
 <article class="change-card kind-new">
-<div class="labels"><span class="category">システム</span><span class="badge new">新規</span></div>
+<div class="labels"><span class="category">システム</span><span class="badge new">NEW</span></div>
 <h4>試合中のHUD</h4>
-<ul><li>専用ゲージを導入。打球とジャンプのチャージは円形、スタミナは横型、ダッシュは縦型。</li><li>打球チャージをオフハンドの上に配置。スタミナの左端は経験値バーに揃える。</li><li>アクティブスキルのクールダウンをアイコン外周に表示。HP・食料・アーマーと、構え・チーム・キャラクター名などの常時テキスト表示を廃止。</li></ul>
+<ul><li class="kind-new"><span class="badge new">NEW</span> 専用ゲージを導入。打球とジャンプのチャージは円形、スタミナは横型、ダッシュは縦型。</li><li>打球チャージをオフハンドの上に配置。スタミナの左端は経験値バーに揃える。</li><li class="kind-new"><span class="badge new">NEW</span> アクティブスキルのクールダウンをアイコン外周に表示</li><li class="kind-remove"><span class="badge remove">削除</span> <strong>HP・食料・アーマーのゲージ</strong></li><li class="kind-remove"><span class="badge remove">削除</span> <strong>構え・チーム・キャラクター名などの常時テキスト表示</strong></li></ul>
 </article>
 <article class="change-card kind-change">
 <div class="labels"><span class="category">システム</span><span class="badge change">変更</span></div>
 <h4>ホットバー</h4>
-<ul><li>試合中の選択枠を1番に固定</li><li>9番にキャラクター別の名札アイコンを配置。カーソルを合わせると名前を確認できる。</li></ul>
+<ul><li>試合中の選択枠を1番に固定</li><li class="kind-new"><span class="badge new">NEW</span> 9番にキャラクター別の名札アイコンを配置。カーソルを合わせると名前を確認できる。</li></ul>
 </article>
 <article class="change-card kind-change">
 <div class="labels"><span class="category">システム</span><span class="badge change">変更</span></div>
@@ -164,12 +169,12 @@ main{width:min(930px,calc(100% - 56px))}.hero h1{font-size:clamp(1.8rem,6vw,3.5r
 <article class="change-card kind-fix">
 <div class="labels"><span class="category">オーグメント</span><span class="badge fix">修正</span></div>
 <h4>オーグメント選択</h4>
-<ul><li class="kind-fix"><span class="badge fix">修正</span> 選択画面の残り時間を1秒ごとに更新</li><li class="kind-new"><span class="badge new">新規</span> 未選択のまま残り5秒で通知音を追加</li></ul>
+<ul><li class="kind-fix"><span class="badge fix">修正</span> 選択画面の残り時間を1秒ごとに更新</li><li class="kind-new"><span class="badge new">NEW</span> 未選択のまま残り5秒で通知音を追加</li></ul>
 </article>
 <article class="change-card kind-new">
-<div class="labels"><span class="category">オーグメント</span><span class="badge new">新規</span></div>
+<div class="labels"><span class="category">オーグメント</span><span class="badge new">NEW</span></div>
 <h4>取得済みオーグメント</h4>
-<ul><li>取得したカードをホットバー3番から左詰めで表示</li><li>カードの外観でレア度が分かる。カーソルを合わせると効果を確認できる。</li></ul>
+<ul><li>取得したカードをホットバー3番から左詰めで表示</li><li class="kind-new"><span class="badge new">NEW</span> カードの外観でレア度が分かる。カーソルを合わせると効果を確認できる。</li></ul>
 </article>
 <article class="change-card kind-change">
 <div class="labels"><span class="category">オーグメント</span><span class="badge change">変更</span></div>
