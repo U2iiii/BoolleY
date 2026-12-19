@@ -88,6 +88,7 @@ main{width:min(930px,calc(100% - 56px))}.hero h1{font-size:clamp(1.8rem,6vw,3.5r
 .patch-history a[aria-current="true"]{border-color:#173e64;border-left:5px solid var(--orange);background:#173e64;color:#fff}
 .patch-release{scroll-margin-top:1rem}
 @media(max-width:760px){.patch-layout{width:calc(100% - 28px);grid-template-columns:minmax(0,1fr);gap:1rem}.patch-history{position:static;max-height:none}.patch-history ul{grid-template-columns:repeat(auto-fit,minmax(7.6rem,1fr))}}
+.patch-theme{max-width:38em;margin:.8rem 0 1.15rem;color:#e4eef8}.patch-history a small{font-size:.78em;line-height:1.4}
 </style></head>
 <body>
 <header class="top"><nav class="wrap" aria-label="Wiki"><a class="brand" href="index.html">← BOOLLEY / WIKI</a><div class="theme-tools"><a href="index.html#dex">図鑑へ</a><button type="button" class="theme-switch" id="theme-switch" role="switch" aria-checked="false" hidden><span class="theme-track" aria-hidden="true"></span>ダークモード</button></div></nav></header>
@@ -95,9 +96,83 @@ main{width:min(930px,calc(100% - 56px))}.hero h1{font-size:clamp(1.8rem,6vw,3.5r
 <aside class="patch-history"><nav aria-labelledby="patch-history-heading">
 <h2 id="patch-history-heading">パッチ一覧</h2>
 <!-- Add one link and its matching .patch-release section per published version, newest first. -->
-<ul><li><a href="#patch-1-1" aria-current="true">パッチ1.1</a></li></ul>
+<ul><li><a href="#patch-1-2" aria-current="true">パッチ1.2<br><small>もっと気軽に、もっと華やかに</small></a></li><li><a href="#patch-1-1">パッチ1.1</a></li></ul>
 </nav></aside>
-<div class="patch-content"><section class="patch-release" id="patch-1-1" aria-labelledby="release-heading">
+<div class="patch-content">
+<section class="patch-release" id="patch-1-2" aria-labelledby="release-1-2-heading">
+<header class="hero"><p class="k">PATCH NOTES / 1.2</p><h1>パッチノート</h1>
+<div class="release"><h2 id="release-1-2-heading">パッチ1.2「もっと気軽に、もっと華やかに」</h2><time class="date" datetime="2026-12-19">2026年12月19日</time></div>
+<p class="patch-theme">アシストで、初めてのラリーもつなぎやすく。新しい会場と得点演出で、いつもの試合をもっと華やかに。</p>
+<nav class="jump" aria-label="変更点のカテゴリ"><a href="#p12-assist">アシスト</a><a href="#p12-venues">スタジアム・演出</a><a href="#p12-systems">システム</a><a href="#p12-characters">キャラクター</a></nav>
+<div class="patch-key" aria-label="変更種別の凡例"><span class="badge new">NEW</span><span class="badge buff">強化</span><span class="badge nerf">弱体化</span><span class="badge adjust">調整</span><span class="badge change">変更</span><span class="badge fix">修正</span></div></header>
+<section class="group" id="p12-assist" aria-labelledby="p12-assist-heading"><h3 id="p12-assist-heading">アシスト</h3><div class="cards">
+<article class="change-card kind-new">
+<div class="labels"><span class="category">システム</span><span class="badge new">NEW</span></div>
+<h4>アシストモード（試合設定）</h4>
+<ul><li>標準は<strong>OFF</strong>。主催者が試合設定でONに切り替える。OFFでは従来どおり手動で操作。</li>
+<li><strong>トス・レシーブ</strong>：味方が次のプレーにつなぎやすい高さに補正。</li>
+<li><strong>ジャンプ</strong>：打てるボールが上がっているとき、Spaceでチャージなしでも適切な高さまでジャンプ。</li>
+<li><strong>スパイク・サーブ</strong>：ネットやアウトを避けるように角度・強さを補正。コートに収まる範囲では自分の狙い・強さを反映。</li>
+<li>操作を補助しても、通常の操作で同程度の動きをした場合に近いスタミナを消費。</li>
+<li><strong>予想着弾地点</strong>を参加者・観戦者全員に表示。</li></ul>
+</article>
+</div></section>
+<section class="group" id="p12-venues" aria-labelledby="p12-venues-heading"><h3 id="p12-venues-heading">スタジアム・演出</h3><div class="cards">
+<article class="change-card kind-new">
+<div class="labels"><span class="category">システム</span><span class="badge new">NEW</span></div>
+<h4>スタジアム選択</h4>
+<ul><li><strong>シンプルスタジアム・煉獄・氷河の城・密林・ビーチ・天界</strong>の6会場。客席や屋根、通路、外観が会場ごとに異なる。煉獄にはネザーの赤い霧を採用。</li>
+<li>コートの形やルールは同じ。床材は会場ごとに変わるが、BULLとFOXの陣地は色で見分けられる。</li>
+<li>試合を作成すると空いている会場へランダムに移動。後から参加するプレイヤーも同じ会場に入る。</li>
+<li>試合前に主催者が会場を指定、またはランダムに選び直すと、参加者全員が移動。使用中の会場は選べない。</li></ul>
+</article>
+<article class="change-card kind-new">
+<div class="labels"><span class="category">システム</span><span class="badge new">NEW</span></div>
+<h4>会場ごとの得点演出</h4>
+<ul><li>得点時に、会場ごとに異なるエフェクトと効果音を再生。煉獄では得点チームの色の炎が上がる。演出はプレーに影響しない。</li></ul>
+</article>
+<article class="change-card kind-new">
+<div class="labels"><span class="category">システム</span><span class="badge new">NEW</span></div>
+<h4>ブレーク演出</h4>
+<ul><li>レシーブ側が得点すると<strong>BREAK</strong>専用のカットインと演出を表示。</li></ul>
+</article>
+</div></section>
+<section class="group" id="p12-systems" aria-labelledby="p12-systems-heading"><h3 id="p12-systems-heading">システム</h3><div class="cards">
+<article class="change-card kind-adjust">
+<div class="labels"><span class="category">システム</span><span class="badge adjust">調整</span></div>
+<h4>レシーブの高さと強打への反応</h4>
+<ul><li class="delta-row kind-buff"><span class="badge buff">強化</span> <span class="delta-label">レシーブの高さ</span> <span class="delta-values"><span class="delta-before">従来の高さ</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">1.2倍</strong></span></li>
+<li class="kind-buff"><span class="badge buff">強化</span> 味方に向けたレシーブは、次のトスや攻撃につなげやすいようさらに高く上がる。</li>
+<li class="kind-nerf"><span class="badge nerf">弱体化</span> 相手のスパイクのチャージ量が多いほど、レシーブがランダムな方向にはじけやすくなる。</li></ul>
+</article>
+<article class="change-card kind-change">
+<div class="labels"><span class="category">システム</span><span class="badge change">変更</span></div>
+<h4>速い返球への直接トス</h4>
+<ul><li>判定基準は打球の種類ではなく<strong>球速</strong>。トス程度の球速なら、直接トスで狙った方向へ返せる。</li>
+<li>それより速い球は直接トスで保持できず、当てても減速しながら元の進行方向に流れる。真上を向くだけでは強打を真上に止められない。</li></ul>
+</article>
+<article class="change-card kind-new">
+<div class="labels"><span class="category">システム</span><span class="badge new">NEW</span></div>
+<h4>リプレイのON／OFF</h4>
+<ul><li>試合設定で切り替え可能。標準はON。</li>
+<li>OFFではリプレイとチャレンジを省略し、着弾をその場で判定。得点・ブレーク演出は残る。</li></ul>
+</article>
+</div></section>
+<section class="group" id="p12-characters" aria-labelledby="p12-characters-heading"><h3 id="p12-characters-heading">キャラクター</h3><div class="cards">
+<article class="change-card kind-nerf">
+<div class="labels"><span class="category">キャラクター</span><span class="badge nerf">弱体化</span></div>
+<h4>レオナルド</h4>
+<ul><li class="delta-row kind-nerf"><span class="badge nerf">弱体化</span> <span class="delta-label">パッシブ：サーブのカーブ操作</span> <span class="delta-values"><span class="delta-before">着弾または相手が拾うまで</span> <span class="delta-arrow" aria-label="から">→</span> <strong class="delta-after">打ち出し直後のみ</strong></span></li>
+<li>途中で操作が切れ、その時点の軌道で飛ぶ。相手は残りの軌道を読んでレシーブできる。</li></ul>
+</article>
+<article class="change-card kind-change">
+<div class="labels"><span class="category">キャラクター</span><span class="badge change">変更</span></div>
+<h4>ニコチン</h4>
+<ul><li>狙いがコート内でもカーブでアウトになる場合、曲がりを必要な分だけ抑える。最初からコート外を狙った打球は補正しない。</li></ul>
+</article>
+</div></section>
+</section>
+<section class="patch-release" id="patch-1-1" aria-labelledby="release-heading">
 <header class="hero" id="patches"><p class="k">PATCH NOTES</p><h1>パッチノート</h1>
 <div class="release"><h2 id="release-heading">パッチ1.1</h2><span class="date">2026年12月17日〜<time datetime="2026-12-18">18日</time></span></div>
 <nav class="jump" aria-label="変更点のカテゴリ"><a href="#characters">キャラクター</a><a href="#systems">システム</a><a href="#augments">オーグメント</a></nav><div class="patch-key" aria-label="変更種別の凡例"><span class="badge new">NEW</span><span class="badge buff">強化</span><span class="badge nerf">弱体化</span><span class="badge adjust">調整</span><span class="badge change">変更</span><span class="badge fix">修正</span><span class="badge remove">削除</span></div></header>
